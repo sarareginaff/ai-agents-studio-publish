@@ -1,0 +1,8 @@
+{
+  "name": "AI Agent Validator \u0026 Simulator",
+  "description": "Uma plataforma interativa para criar, gerenciar e testar agentes de IA com LangChain, limites de memória, RAG local e servidores MCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
